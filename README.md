@@ -35,6 +35,8 @@ node bin/eda-design-agent.js eda_gate_full --project ".../MyBoard.eprj3"
 node bin/eda-design-agent.js eda_export_fab --project ".../MyBoard.eprj3" --args-file examples/regression_export_args.json
 ```
 
+`examples/*.json` 里的路径是模板（`<你的用户名>`），运行前替换成自己的实际路径；导出目录必须已存在，否则工具报 `diskOk=false` 并以退出码 1 结束。
+
 含中文/空格的 JSON 参数一律用 `--args-file`（UTF-8），避免 shell 转义问题。
 
 ## 作为 MCP Server 接入 AI Agent
@@ -50,7 +52,7 @@ stdio JSON-RPC（协议 `2024-11-05`），暴露全部 24 个工具。Claude Cod
   "mcpServers": {
     "eda-design-agent": {
       "command": "node",
-      "args": ["D:/嘉立创/PCB/eda-design-agent/bin/eda-design-agent.js", "mcp"]
+      "args": ["<仓库绝对路径>/bin/eda-design-agent.js", "mcp"]
     }
   }
 }

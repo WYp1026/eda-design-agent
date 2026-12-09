@@ -46,8 +46,8 @@
 ## 复现命令
 
 ```powershell
-cd D:\嘉立创\PCB\eda-design-agent
+cd <仓库目录>
 node --test test/unit.test.js
 node test/mcp-smoke.mjs
-node bin/eda-design-agent.js eda_gate_full --project "C:/Users/王耀朋/Documents/LCEDA-Pro/projects/LiPo555BreathingTypeC/LiPo555BreathingTypeC.eprj3"
+node bin/eda-design-agent.js eda_gate_full --project "C:/Users/<你的用户名>/Documents/LCEDA-Pro/projects/LiPo555BreathingTypeC/LiPo555BreathingTypeC.eprj3"
 ```

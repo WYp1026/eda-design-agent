@@ -9,11 +9,11 @@ const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 test("parseFlags 解析中文路径与 JSON 参数", () => {
   const { flags, positional } = parseFlags([
     "eda_gate_full",
-    "--project", "C:/Users/王耀朋/Documents/LCEDA-Pro/projects/板子/板子.eprj3",
+    "--project", "C:/Users/示例用户/Documents/LCEDA-Pro/projects/我的板子/我的板子.eprj3",
     "--args", '{"lcsc":["C25744"]}',
   ]);
   assert.deepEqual(positional, ["eda_gate_full"]);
-  assert.equal(flags.project, "C:/Users/王耀朋/Documents/LCEDA-Pro/projects/板子/板子.eprj3");
+  assert.equal(flags.project, "C:/Users/示例用户/Documents/LCEDA-Pro/projects/我的板子/我的板子.eprj3");
   assert.equal(flags.args, '{"lcsc":["C25744"]}');
 });
 
