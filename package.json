@@ -1,0 +1,17 @@
+{
+  "name": "eda-design-agent",
+  "version": "0.1.0",
+  "description": "嘉立创EDA AI 设计代理：真实料号校验、双零门禁、可下单制造输出（AI Agent 赛道参赛工具）",
+  "type": "module",
+  "bin": {
+    "eda-design-agent": "bin/eda-design-agent.js"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "mcp": "node bin/eda-design-agent.js mcp"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

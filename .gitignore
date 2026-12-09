@@ -1,0 +1,5 @@
+node_modules/
+*.log
+regression_*.json
+/data/
+/workspace/
