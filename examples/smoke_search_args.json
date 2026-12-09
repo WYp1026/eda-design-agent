@@ -1,0 +1,5 @@
+{
+  "queries": [
+    { "properties": { "name": "排针 2P 2.54mm" }, "limit": 3 }
+  ]
+}

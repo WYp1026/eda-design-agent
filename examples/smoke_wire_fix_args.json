@@ -1,0 +1,6 @@
+{
+  "connections": [
+    { "designator": "R1", "pin": "1", "net": "VCC", "dir": "left", "length": 55 },
+    { "designator": "LED1", "pin": "2", "net": "GND", "dir": "left", "length": 55 }
+  ]
+}

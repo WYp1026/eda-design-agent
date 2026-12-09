@@ -1,0 +1,6 @@
+{
+  "components": [
+    { "designator": "R1", "lcsc": "C7468513", "x": 400, "y": 300, "value": "100kΩ" },
+    { "designator": "LED1", "lcsc": "C2286", "x": 520, "y": 300, "value": "红色LED" }
+  ]
+}

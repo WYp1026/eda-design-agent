@@ -1,0 +1,6 @@
+{
+  "connections": [
+    { "designator": "J1", "pin": "1", "net": "VCC" },
+    { "designator": "J1", "pin": "2", "net": "GND" }
+  ]
+}

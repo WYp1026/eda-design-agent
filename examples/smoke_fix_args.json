@@ -1,0 +1,5 @@
+{
+  "components": [
+    { "designator": "LED1", "lcsc": "C2286", "x": 520, "y": 300 }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "netClasses": [
+    { "name": "PWR", "nets": ["VCC", "GND"], "width": 20, "priority": 20 },
+    { "name": "SIG", "nets": ["LED_A"], "width": 10, "priority": 10 }
+  ],
+  "mode": "REMOVE",
+  "wait": true
+}

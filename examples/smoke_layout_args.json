@@ -1,0 +1,7 @@
+{
+  "placements": [
+    { "designator": "J1", "x": 120, "y": -300, "rotation": 0 },
+    { "designator": "R1", "x": 400, "y": -300, "rotation": 0 },
+    { "designator": "LED1", "x": 650, "y": -300, "rotation": 0 }
+  ]
+}

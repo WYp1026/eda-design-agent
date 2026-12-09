@@ -1,0 +1,6 @@
+{
+  "queries": [
+    { "properties": { "name": "2.54mm 1x2P 直插 排针" }, "limit": 5 },
+    { "properties": { "supplierId": "C124375" }, "limit": 1 }
+  ]
+}
