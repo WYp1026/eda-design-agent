@@ -3,3 +3,7 @@ node_modules/
 regression_*.json
 /data/
 /workspace/
+github_token.txt
+device_code.json
+push_device.log
+scripts/poll_device.ps1
