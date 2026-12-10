@@ -103,6 +103,10 @@ node test/mcp-smoke.mjs         # MCP 协议冒烟（需 EDA 客户端在运行�
 - 22 件锂电池 555 呼吸灯板（真实设计）全量回归：双零门禁 + 制造四件套
 - 从零冒烟板 `AgentSmokeLed`（排针+电阻+LED）：新建工程 → 放置接线 → PCB → 布线 → 导出，全程无 GUI
 
+## 演示视频
+
+[video/eda-design-agent-demo.mp4](video/eda-design-agent-demo.mp4)（1920×1080，约 1 分 21 秒）：真实 CLI 调用的环境体检、料号验真（含伪 C99 拦截）、555 板双零门禁、原理图/PCB 渲染图、制造四件套落盘核验。重新生成方式见 [video/README.md](video/README.md)。
+
 ## 已知限制
 
 - `batchSearchDevices` 在 4.1.126 HALF_OFFLINE 下后端返回异常，工具自动降级 `search` + 验真。

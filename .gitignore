@@ -1,6 +1,8 @@
 node_modules/
 *.log
 /regression_*.json
+/video/frames/
+demo_*.json
 /data/
 /workspace/
 github_token.txt
